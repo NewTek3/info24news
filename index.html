@@ -6,50 +6,52 @@
 <title>Info24News — Totul într-un singur loc / Everything in one place</title>
 <meta name="description" content="Info24News: știri zilnice Teleorman, Olt și Giurgiu și aplicații gratuite pentru telefon și TV — Player IPTV, VPN, GPS, Verificator Liste IPTV, NewsDating, InfoLauncher, InfoPanels, InfoStat. RO/EN.">
 <style>
-:root{--navy:#070b24;--navy2:#0d1440;--purple:#7c3aed;--pink:#ec4899;--cyan:#22d3ee;--text:#f5f7ff;--muted:#b9c2e8;--card:rgba(255,255,255,.06);--border:rgba(255,255,255,.14);--green:#25d366}
+:root{--red:#e30613;--red2:#7a0006;--yellow:#ffd200;--bg:#0b0b0f;--card:#1a1a21;--border:#333;--text:#fff;--muted:#c9c9d1;--green:#25d366}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:radial-gradient(1000px 600px at 85% -10%,rgba(236,72,153,.35),transparent 60%),radial-gradient(900px 700px at -10% 10%,rgba(124,58,237,.45),transparent 60%),linear-gradient(160deg,var(--navy),var(--navy2) 55%,#160a33);color:var(--text);min-height:100vh;overflow-x:hidden}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);min-height:100vh;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
-.topbar{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 20px;background:rgba(7,11,36,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--border);flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.3px;font-size:1.1rem}
-.globe{width:42px;height:42px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#7dd3fc,#2563eb 45%,#1e1b4b 100%);display:grid;place-items:center;font-size:22px;box-shadow:0 0 26px rgba(34,211,238,.6);animation:float 4s ease-in-out infinite}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.topbar{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 20px;background:linear-gradient(90deg,var(--red),var(--red2));flex-wrap:wrap;box-shadow:0 8px 30px rgba(0,0,0,.45)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:950;letter-spacing:.3px;font-size:1.35rem;text-transform:uppercase}
+.globe{width:42px;height:42px;border-radius:12px;background:#000;display:grid;place-items:center;font-size:22px;border:2px solid var(--yellow)}
 .nav{display:flex;gap:4px;flex-wrap:wrap}
-.nav a{padding:8px 13px;border-radius:999px;font-weight:800;color:var(--muted);font-size:.94rem;transition:.25s}
-.nav a:hover{background:rgba(255,255,255,.1);color:#fff}
-.lang{display:flex;gap:6px;background:rgba(255,255,255,.08);padding:4px;border-radius:999px;border:1px solid var(--border)}
-.lang button{border:0;cursor:pointer;padding:8px 16px;border-radius:999px;font-weight:900;background:transparent;color:var(--muted);font-size:.95rem;transition:.25s}
-.lang button.active{background:linear-gradient(90deg,var(--purple),var(--pink));color:#fff;box-shadow:0 6px 20px rgba(236,72,153,.45)}
+.nav a{padding:8px 13px;border-radius:999px;font-weight:900;color:#fff;font-size:.94rem;text-transform:uppercase}
+.nav a:hover{background:rgba(0,0,0,.35)}
+.lang{display:flex;gap:6px}
+.lang button{border:0;cursor:pointer;padding:9px 18px;border-radius:999px;font-weight:900;background:#26262e;color:#fff;font-size:.95rem}
+.lang button.active{background:var(--yellow);color:#000}
+.ticker{background:var(--yellow);color:#000;font-weight:900;overflow:hidden;white-space:nowrap;padding:9px 0;font-size:1rem}
+.ticker span{display:inline-block;padding-left:100%;animation:tick 30s linear infinite}
+@keyframes tick{to{transform:translateX(-100%)}}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px 70px}
-.hero{text-align:center;padding:70px 0 30px}
-.badge{display:inline-block;padding:7px 16px;border-radius:999px;border:1px solid rgba(34,211,238,.5);color:#a5f3fc;background:rgba(34,211,238,.1);font-weight:800;font-size:.9rem;margin-bottom:20px}
-h1{font-size:clamp(2.6rem,7.5vw,5rem);line-height:1.03;font-weight:950}
-h1 .grad{background:linear-gradient(90deg,var(--cyan),var(--purple),var(--pink),#f59e0b);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite}
-@keyframes shine{to{background-position:220% 0}}
+.hero{text-align:center;padding:56px 0 26px}
+.badge{display:inline-block;padding:7px 16px;border-radius:999px;background:var(--red);color:#fff;font-weight:900;font-size:.9rem;margin-bottom:20px;text-transform:uppercase;letter-spacing:.5px}
+h1{font-size:clamp(2.6rem,7.5vw,5rem);line-height:1.02;font-weight:950;text-transform:uppercase}
+h1 .grad{color:var(--red)}
 .sub{max-width:820px;margin:22px auto 0;color:var(--muted);font-size:clamp(1.05rem,2.4vw,1.32rem);line-height:1.65}
 .cta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:34px}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 28px;border-radius:999px;font-weight:950;font-size:1.05rem;transition:.25s;border:1px solid var(--border)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:17px 30px;border-radius:14px;font-weight:950;font-size:1.05rem;transition:.25s}
 .btn:hover{transform:translateY(-3px)}
-.btn-main{background:linear-gradient(90deg,var(--purple),var(--pink));color:#fff;box-shadow:0 12px 34px rgba(236,72,153,.42)}
-.btn-wa{background:linear-gradient(90deg,#128c4a,var(--green));color:#fff;box-shadow:0 12px 34px rgba(37,211,102,.4)}
-.btn-ghost{background:rgba(255,255,255,.07);color:var(--text)}
-section{padding:54px 0 6px}
-h2{font-size:clamp(1.75rem,4vw,2.6rem);font-weight:950;text-align:center}
-.lead{text-align:center;color:var(--muted);max-width:820px;margin:14px auto 32px;line-height:1.7;font-size:1.06rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
-.card{background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.03));border:1px solid var(--border);border-radius:24px;padding:27px;transition:.3s;position:relative;overflow:hidden;display:block}
-.card:hover{transform:translateY(-6px);border-color:rgba(236,72,153,.55);box-shadow:0 22px 44px rgba(0,0,0,.42)}
+.btn-main{background:linear-gradient(90deg,var(--red),#8f0008);color:#fff;box-shadow:0 12px 34px rgba(227,6,19,.4)}
+.btn-wa{background:linear-gradient(90deg,#128c4a,var(--green));color:#fff}
+.btn-ghost{background:#26262e;color:#fff;border:1px solid var(--border)}
+section{padding:50px 0 6px}
+h2{font-size:clamp(1.75rem,4vw,2.6rem);font-weight:950;text-align:center;text-transform:uppercase}
+h2::after{content:"";display:block;width:90px;height:6px;background:var(--red);border-radius:99px;margin:14px auto 0}
+.lead{text-align:center;color:var(--muted);max-width:820px;margin:16px auto 32px;line-height:1.7;font-size:1.06rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--border);border-top:5px solid var(--red);border-radius:16px;padding:24px;transition:.3s;position:relative;overflow:hidden;display:block}
+.card:hover{transform:translateY(-6px);border-color:var(--red);box-shadow:0 22px 44px rgba(0,0,0,.5)}
 .card .icon{font-size:2.5rem;margin-bottom:14px;display:block}
-.card h3{font-size:1.32rem;margin-bottom:9px}
+.card h3{font-size:1.32rem;margin-bottom:9px;font-weight:950}
 .card p{color:var(--muted);line-height:1.65}
-.card .go{display:inline-block;margin-top:17px;font-weight:900;color:#f9a8d4}
-.card .tag{position:absolute;top:16px;right:16px;font-size:.74rem;font-weight:900;letter-spacing:.6px;padding:5px 11px;border-radius:999px;background:rgba(34,211,238,.14);border:1px solid rgba(34,211,238,.45);color:#a5f3fc}
-.card .ver{display:inline-block;vertical-align:middle;margin-left:8px;font-size:.72rem;font-weight:900;letter-spacing:.4px;padding:3px 9px;border-radius:999px;background:linear-gradient(90deg,rgba(124,58,237,.55),rgba(236,72,153,.55));border:1px solid rgba(236,72,153,.6);color:#fff}
-.partner{background:linear-gradient(120deg,rgba(124,58,237,.38),rgba(236,72,153,.3));border:1px solid rgba(236,72,153,.55);border-radius:30px;padding:46px 30px;text-align:center;margin-top:16px}
-.partner p{color:#e9e4ff;line-height:1.75;max-width:780px;margin:15px auto 27px;font-size:1.1rem}
-footer{text-align:center;color:var(--muted);padding:52px 20px 36px;border-top:1px solid var(--border);margin-top:56px;line-height:1.9}
-footer a{color:#f9a8d4;font-weight:800}
+.card .go{display:inline-block;margin-top:17px;font-weight:900;color:var(--yellow)}
+.card .tag{position:absolute;top:16px;right:16px;font-size:.72rem;font-weight:900;letter-spacing:.6px;padding:5px 11px;border-radius:999px;background:var(--red);color:#fff}
+.card .ver{display:inline-block;vertical-align:middle;margin-left:8px;font-size:.72rem;font-weight:900;padding:3px 9px;border-radius:999px;background:var(--yellow);color:#000}
+.partner{background:linear-gradient(120deg,#2a0003,#1a1a21);border:1px solid var(--border);border-top:6px solid var(--red);border-radius:20px;padding:46px 30px;text-align:center;margin-top:16px}
+.partner p{color:var(--muted);line-height:1.75;max-width:780px;margin:18px auto 27px;font-size:1.1rem}
+footer{text-align:center;color:var(--muted);padding:52px 20px 36px;border-top:4px solid var(--red);margin-top:56px;line-height:1.9;background:#08080b}
+footer a{color:var(--yellow);font-weight:800}
 .reveal{opacity:0;transform:translateY(26px);transition:.7s ease}
 .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
@@ -69,6 +71,7 @@ footer a{color:#f9a8d4;font-weight:800}
     <button id="btn-en" onclick="setLang('en')">🇬🇧 EN</button>
   </nav>
 </header>
+<div class="ticker"><span>🔴 ULTIMA ORĂ &nbsp;•&nbsp; Știri Teleorman • Olt • Giurgiu &nbsp;•&nbsp; Aplicații gratuite pentru telefon și TV &nbsp;•&nbsp; InfoNews v5 — știri, alerte și anunțuri &nbsp;•&nbsp; Făcute din suflet, pentru oameni ❤️ &nbsp;•&nbsp; RO/EN peste tot</span></div>
 
 <div class="wrap">
   <div class="hero">
@@ -83,7 +86,7 @@ footer a{color:#f9a8d4;font-weight:800}
   </div>
 
   <section aria-label="Mesaj de la Dragos">
-    <div class="reveal" style="max-width:860px;margin:10px auto 0;padding:28px 24px;text-align:center;border-radius:26px;background:linear-gradient(135deg,rgba(124,58,237,.28),rgba(236,72,153,.22),rgba(249,115,22,.18));border:1px solid rgba(255,255,255,.22);box-shadow:0 18px 50px rgba(0,0,0,.25)">
+    <div class="reveal" style="max-width:860px;margin:10px auto 0;padding:28px 24px;text-align:center;border-radius:20px;background:#1a1a21;border:1px solid #333;border-top:6px solid #e30613;box-shadow:0 18px 50px rgba(0,0,0,.25)">
       <div style="font-size:34px;line-height:1">❤️</div>
       <h2 data-i18n="heartT" style="margin:10px 0 12px">De la mine, pentru voi</h2>
       <p data-i18n="heartP" style="font-size:1.08rem;line-height:1.75;margin:0 auto;max-width:760px">Eu sunt Dragos. Tot ce vedeți aici — știrile, aplicațiile și comunitățile Info24News — este <b>gratuit</b>. Nu vă cer bani și nu vă pun condiții. Le fac din suflet, pentru oameni, ca să vă fie de folos în fiecare zi. Dacă ceva de aici v-a ajutat, cea mai mare mulțumire pentru mine este să-l dați mai departe, unui prieten sau unui om drag.</p>
@@ -146,7 +149,7 @@ footer a{color:#f9a8d4;font-weight:800}
  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px">
   <div style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:16px 8px"><div id="st-visits" style="font-size:30px;font-weight:900">…</div><div data-ro="👁 Vizite pe pagină" data-en="👁 Page visits">👁 Vizite pe pagină</div></div>
   <div style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:16px 8px"><div id="st-downloads" style="font-size:30px;font-weight:900">…</div><div data-ro="⬇ Descărcări apăsate" data-en="⬇ Download clicks">⬇ Descărcări apăsate</div></div>
-  <div style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:16px 8px"><div style="font-size:30px;font-weight:900">8</div><div data-ro="📱 Aplicații" data-en="📱 Apps">📱 Aplicații</div></div>
+  <div style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:16px 8px"><div style="font-size:30px;font-weight:900">9</div><div data-ro="📱 Aplicații" data-en="📱 Apps">📱 Aplicații</div></div>
   <div style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:16px 8px"><div style="font-size:30px;font-weight:900">3</div><div data-ro="🗺 Județe: Teleorman, Olt, Giurgiu" data-en="🗺 Counties: Teleorman, Olt, Giurgiu">🗺 Județe: Teleorman, Olt, Giurgiu</div></div>
   <div style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:16px 8px"><div style="font-size:30px;font-weight:900">RO/EN</div><div data-ro="🌐 Română / Engleză" data-en="🌐 Romanian / English">🌐 Română / Engleză</div></div>
  </div>
@@ -262,7 +265,7 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 <!-- INFO24_SHARE_V1 -->
 <style>
 #info24-share{position:fixed;right:16px;bottom:16px;z-index:99999;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
-#info24-share .i24s-main{border:0;cursor:pointer;border-radius:999px;padding:13px 20px;font-size:16px;font-weight:900;color:#fff;background:linear-gradient(90deg,#7c3aed,#ec4899);box-shadow:0 10px 30px rgba(0,0,0,.38)}
+#info24-share .i24s-main{border:0;cursor:pointer;border-radius:999px;padding:13px 20px;font-size:16px;font-weight:900;color:#fff;background:linear-gradient(90deg,#e30613,#8f0008);box-shadow:0 10px 30px rgba(0,0,0,.38)}
 #info24-share .i24s-main:focus-visible,#info24-share a:focus-visible,#info24-share button:focus-visible{outline:3px solid #facc15;outline-offset:2px}
 #info24-share .i24s-menu{display:none;position:absolute;right:0;bottom:58px;width:238px;padding:10px;border-radius:18px;background:#17142b;color:#fff;border:1px solid rgba(255,255,255,.22);box-shadow:0 18px 45px rgba(0,0,0,.45)}
 #info24-share.open .i24s-menu{display:block}

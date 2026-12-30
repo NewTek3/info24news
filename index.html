@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Info24News — Totul într-un singur loc / Everything in one place</title>
-<meta name="description" content="Info24News: știri zilnice Teleorman, Olt și Giurgiu și aplicații gratuite pentru telefon și TV — Player IPTV, VPN, GPS, Verificator Liste IPTV, NewsDating, InfoLauncher, InfoPanels. RO/EN.">
+<meta name="description" content="Info24News: știri zilnice Teleorman, Olt și Giurgiu și aplicații gratuite pentru telefon și TV — Player IPTV, VPN, GPS, Verificator Liste IPTV, NewsDating, InfoLauncher, InfoPanels, InfoStat. RO/EN.">
 <style>
 :root{--navy:#070b24;--navy2:#0d1440;--purple:#7c3aed;--pink:#ec4899;--cyan:#22d3ee;--text:#f5f7ff;--muted:#b9c2e8;--card:rgba(255,255,255,.06);--border:rgba(255,255,255,.14);--green:#25d366}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -45,6 +45,7 @@ h2{font-size:clamp(1.75rem,4vw,2.6rem);font-weight:950;text-align:center}
 .card p{color:var(--muted);line-height:1.65}
 .card .go{display:inline-block;margin-top:17px;font-weight:900;color:#f9a8d4}
 .card .tag{position:absolute;top:16px;right:16px;font-size:.74rem;font-weight:900;letter-spacing:.6px;padding:5px 11px;border-radius:999px;background:rgba(34,211,238,.14);border:1px solid rgba(34,211,238,.45);color:#a5f3fc}
+.card .ver{display:inline-block;vertical-align:middle;margin-left:8px;font-size:.72rem;font-weight:900;letter-spacing:.4px;padding:3px 9px;border-radius:999px;background:linear-gradient(90deg,rgba(124,58,237,.55),rgba(236,72,153,.55));border:1px solid rgba(236,72,153,.6);color:#fff}
 .partner{background:linear-gradient(120deg,rgba(124,58,237,.38),rgba(236,72,153,.3));border:1px solid rgba(236,72,153,.55);border-radius:30px;padding:46px 30px;text-align:center;margin-top:16px}
 .partner p{color:#e9e4ff;line-height:1.75;max-width:780px;margin:15px auto 27px;font-size:1.1rem}
 footer{text-align:center;color:var(--muted);padding:52px 20px 36px;border-top:1px solid var(--border);margin-top:56px;line-height:1.9}
@@ -104,12 +105,13 @@ footer a{color:#f9a8d4;font-weight:800}
     <p class="lead" data-i18n="appsP">Făcute de noi, promovate de noi, folosite de oameni reali — pe telefon și pe Smart TV, toate cu RO/EN.</p>
     <div class="grid">
       <a class="card reveal" href="https://info24news.org/info24news-player/" target="_blank" rel="noopener"><span class="tag">PHONE + TV</span><span class="icon">▶️</span><h3>Info24News Player IPTV</h3><p data-i18n="appPlayer">Player IPTV pentru telefon și TV: liste M3U și Xtream, Live TV, filme și seriale, actualizări automate.</p><span class="go"><span data-i18n="visit1">Vizitează pagina</span> →</span></a>
-      <a class="card reveal" href="https://newtek3.github.io/vpn/" target="_blank" rel="noopener"><span class="tag" data-i18n="tagFree1">GRATUIT • FĂRĂ CONT</span><span class="icon">🛡️</span><h3>Info24News VPN</h3><p data-i18n="appVpn">VPN gratuit, fără cont și fără înregistrare: alegi țara și te conectezi. Glob la conectare, telefon și TV.</p><span class="go"><span data-i18n="visit2">Vizitează pagina</span> →</span></a>
+      <a class="card reveal" href="https://newtek3.github.io/vpn/" target="_blank" rel="noopener"><span class="tag" data-i18n="tagFree1">GRATUIT • FĂRĂ CONT</span><span class="icon">🛡️</span><h3>Info24News VPN<span class="ver">v13</span></h3><p data-i18n="appVpn">VPN gratuit, fără cont și fără înregistrare: alegi țara și te conectezi. Glob la conectare, telefon și TV.</p><span class="go"><span data-i18n="visit2">Vizitează pagina</span> →</span></a>
       <a class="card reveal" href="https://newtek3.github.io/gps/" target="_blank" rel="noopener"><span class="tag" data-i18n="tagFree2">GRATUIT</span><span class="icon">🏠</span><h3>Info24News GPS</h3><p data-i18n="appGps">Hartă 3D, trasee și istoric cu dată și oră, căutare de sate și orașe, direcții în aplicație.</p><span class="go"><span data-i18n="visit3">Vizitează pagina</span> →</span></a>
-      <a class="card reveal" href="https://info24news.org/info24news-verificator-liste-iptv-v5-gratuit/" target="_blank" rel="noopener"><span class="tag" data-i18n="tagFree3">GRATUIT</span><span class="icon">🔎</span><h3 data-i18n="appVerT">Verificator Liste IPTV</h3><p data-i18n="appVer">Verifici o listă IPTV în câteva secunde: verdict clar, toate detaliile, mesajul furnizorului și mini-player.</p><span class="go"><span data-i18n="visit4">Vizitează pagina</span> →</span></a>
-      <a class="card reveal" href="https://newtek3.github.io/newsdating/" target="_blank" rel="noopener"><span class="tag">18+</span><span class="icon">💖</span><h3>NewsDating</h3><p data-i18n="appDating">Cunoaște oameni noi, aproape de tine: perete, Povești 24h, grupuri, forumuri, filme, muzică, LIVE și chat.</p><span class="go"><span data-i18n="visit5">Vizitează pagina</span> →</span></a>
-      <a class="card reveal" href="https://newtek3.github.io/infolauncher/" target="_blank" rel="noopener"><span class="tag">ANDROID TV</span><span class="icon">📺</span><h3>InfoLauncher</h3><p data-i18n="appLauncher">Launcher TV cu toate opțiunile premium gratuit: radio românesc cu RDS, postere filme/seriale, screensaver, aplicații din telefon pe TV.</p><span class="go"><span data-i18n="visit6">Vizitează pagina</span> →</span></a>
-      <a class="card reveal" href="https://newtek3.github.io/infopanels/" target="_blank" rel="noopener"><span class="tag" data-i18n="tagFree4">GRATUIT</span><span class="icon">☀️</span><h3>InfoPanels</h3><p data-i18n="appPanels">Panouri solare sub control: producție azi și mâine, alerte meteo pentru panouri, notificări, rezumat dimineața și seara, widget.</p><span class="go"><span data-i18n="visit7">Vizitează pagina</span> →</span></a>
+      <a class="card reveal" href="https://info24news.org/info24news-verificator-liste-iptv-v5-gratuit/" target="_blank" rel="noopener"><span class="tag" data-i18n="tagFree3">GRATUIT</span><span class="icon">🔎</span><h3><span data-i18n="appVerT">Verificator Liste IPTV</span><span class="ver">v5</span></h3><p data-i18n="appVer">Verifici o listă IPTV în câteva secunde: verdict clar, toate detaliile, mesajul furnizorului și mini-player.</p><span class="go"><span data-i18n="visit4">Vizitează pagina</span> →</span></a>
+      <a class="card reveal" href="https://newtek3.github.io/newsdating/" target="_blank" rel="noopener"><span class="tag">18+</span><span class="icon">💖</span><h3>NewsDating<span class="ver">v56</span></h3><p data-i18n="appDating">Cunoaște oameni noi, aproape de tine: perete, Povești 24h, grupuri, forumuri, filme, muzică, LIVE și chat. Nou în v56: player video cu bară de progres, Seen la fiecare vizualizare, „Ce e nou” la fiecare versiune și statistici cu Refresh prin tragere în jos.</p><span class="go"><span data-i18n="visit5">Vizitează pagina</span> →</span></a>
+      <a class="card reveal" href="https://newtek3.github.io/infolauncher/" target="_blank" rel="noopener"><span class="tag">ANDROID TV</span><span class="icon">📺</span><h3>InfoLauncher<span class="ver">v18</span></h3><p data-i18n="appLauncher">Launcher TV cu toate opțiunile premium gratuit: radio românesc cu RDS, postere filme/seriale cu descrieri în română (v18), screensaver, aplicații din telefon pe TV.</p><span class="go"><span data-i18n="visit6">Vizitează pagina</span> →</span></a>
+      <a class="card reveal" href="https://newtek3.github.io/infopanels/" target="_blank" rel="noopener"><span class="tag" data-i18n="tagFree4">GRATUIT</span><span class="icon">☀️</span><h3>InfoPanels<span class="ver">v17</span></h3><p data-i18n="appPanels">Panouri solare sub control: producție azi și mâine, alerte meteo pentru panouri, notificări, rezumat dimineața și seara, widget cu Refresh și ora ultimului refresh (v17).</p><span class="go"><span data-i18n="visit7">Vizitează pagina</span> →</span></a>
+      <a class="card reveal" href="https://newtek3.github.io/infostat/" target="_blank" rel="noopener"><span class="tag" data-i18n="tagFree5">GRATUIT</span><span class="icon">📊</span><h3>InfoStat<span class="ver">v7</span></h3><p data-i18n="appStat">Statistici pentru site-ul tău, ca Statcounter: vizite și clicuri la secundă, țară, județ și oraș, hartă cu vizitatori și banner pentru pagini. Nou în v7: Refresh prin tragere în jos.</p><span class="go"><span data-i18n="visit8">Vizitează pagina</span> →</span></a>
     </div>
   </section>
 
@@ -143,7 +145,7 @@ footer a{color:#f9a8d4;font-weight:800}
  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px">
   <div style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:16px 8px"><div id="st-visits" style="font-size:30px;font-weight:900">…</div><div data-ro="👁 Vizite pe pagină" data-en="👁 Page visits">👁 Vizite pe pagină</div></div>
   <div style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:16px 8px"><div id="st-downloads" style="font-size:30px;font-weight:900">…</div><div data-ro="⬇ Descărcări apăsate" data-en="⬇ Download clicks">⬇ Descărcări apăsate</div></div>
-  <div style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:16px 8px"><div style="font-size:30px;font-weight:900">7+</div><div data-ro="📱 Aplicații" data-en="📱 Apps">📱 Aplicații</div></div>
+  <div style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:16px 8px"><div style="font-size:30px;font-weight:900">8</div><div data-ro="📱 Aplicații" data-en="📱 Apps">📱 Aplicații</div></div>
   <div style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:16px 8px"><div style="font-size:30px;font-weight:900">3</div><div data-ro="🗺 Județe: Teleorman, Olt, Giurgiu" data-en="🗺 Counties: Teleorman, Olt, Giurgiu">🗺 Județe: Teleorman, Olt, Giurgiu</div></div>
   <div style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:16px 8px"><div style="font-size:30px;font-weight:900">RO/EN</div><div data-ro="🌐 Română / Engleză" data-en="🌐 Romanian / English">🌐 Română / Engleză</div></div>
  </div>
@@ -161,7 +163,7 @@ api(counted?"info":"hit","visits").then(function(v){show("st-visits",v==null?lv:
 var ld=local("downloads",false);
 api("info","downloads").then(function(v){show("st-downloads",v==null?ld:Math.max(v,0))}).catch(function(){show("st-downloads",ld)});
 document.addEventListener("click",function(ev){var a=ev.target.closest&&ev.target.closest("a");if(!a)return;var h=(a.href||"").toLowerCase(),t=(a.textContent||"").toLowerCase();
-if(h.indexOf(".apk")>-1||h.indexOf("/player")>-1||h.indexOf("verificator")>-1||h.indexOf("info24news-gps")>-1||h.indexOf("/vpn")>-1||h.indexOf("/gps")>-1||h.indexOf("newsdating")>-1||h.indexOf("infolauncher")>-1||t.indexOf("descarc")>-1||t.indexOf("download")>-1){
+if(h.indexOf(".apk")>-1||h.indexOf("/player")>-1||h.indexOf("verificator")>-1||h.indexOf("info24news-gps")>-1||h.indexOf("/vpn")>-1||h.indexOf("/gps")>-1||h.indexOf("newsdating")>-1||h.indexOf("infolauncher")>-1||h.indexOf("infostat")>-1||h.indexOf("infopanels")>-1||t.indexOf("descarc")>-1||t.indexOf("download")>-1){
 var n=local("downloads",true);show("st-downloads",n);
 api("hit","downloads").then(function(v){if(v!=null)show("st-downloads",v)}).catch(function(){});}},true);
 })();</script>
@@ -222,10 +224,11 @@ appVpn:"Free VPN, no account and no registration: pick a country and connect. Gl
 appGps:"3D map, routes and history with date and time, village and city search, in-app directions.",
 appVerT:"IPTV List Checker",
 appVer:"Check an IPTV list in seconds: clear verdict, full details, provider message and mini-player.",
-appDating:"Meet new people near you: wall, 24h Stories, groups, forums, movies, music, LIVE and chat.",
-appLauncher:"TV launcher with all premium options free: Romanian radio with RDS, movie/series posters, screensaver, apps from phone to TV.",
-tagFree4:"FREE",appPanels:"Solar panels under control: production today and tomorrow, weather alerts for panels, notifications, morning and evening summary, widget.",
-visit1:"Visit the page",visit2:"Visit the page",visit3:"Visit the page",visit4:"Visit the page",visit5:"Visit the page",visit6:"Visit the page",visit7:"Visit the page",
+appDating:"Meet new people near you: wall, 24h Stories, groups, forums, movies, music, LIVE and chat. New in v56: video player with progress bar, Seen on every view, What's new for each version and pull-to-refresh statistics.",
+appLauncher:"TV launcher with all premium options free: Romanian radio with RDS, movie/series posters with Romanian descriptions (v18), screensaver, apps from phone to TV.",
+tagFree4:"FREE",appPanels:"Solar panels under control: production today and tomorrow, weather alerts for panels, notifications, morning and evening summary, widget with Refresh and last-refresh time (v17).",
+tagFree5:"FREE",appStat:"Statistics for your website, like Statcounter: visits and clicks to the second, country, county and city, visitor map and page banner. New in v7: pull-to-refresh.",
+visit1:"Visit the page",visit2:"Visit the page",visit3:"Visit the page",visit4:"Visit the page",visit5:"Visit the page",visit6:"Visit the page",visit7:"Visit the page",visit8:"Visit the page",
 fbT:"Our communities",fbP:"Find us on Facebook, WhatsApp and Telegram, together with local communities and our app users.",
 fb1T:"Info24News",fb2T:"Comuna Buzescu Teleorman",fb3T:"Radio 1 Alexandria",fb4T:"Politica in Teleorman A-Z",
 fbCard1:"👥 2,000 members • 📝 ~5 posts/day — independent news source for Teleorman, Olt and Giurgiu.",fbCard2:"👥 1,000 members • 📝 ~5 posts/day — the Buzescu commune community: local news and discussions.",fbCard3:"👥 94 members • 📝 ~5 posts/day — music and good vibes from Alexandria.",fbCard4:"👥 935 members • 📝 ~3 posts/day — discussions about Teleorman politics, from A to Z.",
